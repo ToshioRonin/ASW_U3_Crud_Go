@@ -1,0 +1,17 @@
+# Archivos de Go ignorados
+/ASW_U3_Crud_Go # El binario ejecutable, si lo construyes fuera de Docker
+/*.exe
+/*.dll
+/*.so
+/vendor
+
+# Directorios de compilación/caché
+/.vscode/
+/dist/
+/bin/
+/go/
+/out/
+*.log
+
+# Variables de entorno
+.env
